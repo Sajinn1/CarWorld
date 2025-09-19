@@ -1,0 +1,37 @@
+﻿@page "/dashboard"
+@using CarWorld.Blazor.Models
+@inject HttpClient Http
+@inject Blazored.SessionStorage.ISessionStorageService SessionStorage
+@using CarWorld.Blazor.Components
+
+<h3>Dashboard</h3>
+
+@if (latestCars == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <div class="row">
+        @foreach (var car in latestCars)
+        {
+            <div class="col-md-4">
+                <CarCard Car="car" ShowActions="false" />
+            </div>
+        }
+    </div>
+}
+
+@code {
+    private List<CarDto>? latestCars;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var token = await SessionStorage.GetItemAsync<string>("authToken");
+        if (!string.IsNullOrEmpty(token))
+            Http.DefaultRequestHeaders.Authorization =
+                new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", token);
+
+        latestCars = await Http.GetFromJsonAsync<List<CarDto>>("api/cars?page=1&pageSize=100");
+    }
+}

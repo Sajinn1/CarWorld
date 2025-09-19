@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\pages\\cars.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\pages\\dashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\components\\carcard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\data\\entities\\caritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:data\\entities\\caritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\models\\abstract\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:models\\abstract\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:api\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\implementation\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:implementation\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\application\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:application\\interfaces\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{691A3171-FB64-4BB1-9A14-AB904C63B4DE}|CarWorld.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\pages\\login.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\components\\redirecttologin.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2982906C-FEE6-42EC-8C63-D01F6BB71D76}|..\\CarWorld.Blazor\\CarWorld.Blazor.csproj|c:\\users\\sajin\\onedrive\\desktop\\carworld.blazor\\services\\customauthstateprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cars.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Cars.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Pages\\Cars.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Cars.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Pages\\Cars.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:20:51.878Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CarCard.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Components\\CarCard.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Components\\CarCard.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Components\\CarCard.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Components\\CarCard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:20:30.179Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{dcc4ea97-1c0c-482b-b205-e541c0df9728}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Dashboard.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Pages\\Dashboard.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Dashboard.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Pages\\Dashboard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T18:10:37.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\App.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\App.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\App.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:14:54.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Program.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Program.cs",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T09:12:02.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Login.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Pages\\Login.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Pages\\Login.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Pages\\Login.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T09:12:49.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:45:29.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:30:16.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:19:00.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RedirectToLogin.razor",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Components\\RedirectToLogin.razor",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Components\\RedirectToLogin.razor",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Components\\RedirectToLogin.razor",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Components\\RedirectToLogin.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T16:33:09.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\API\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\API\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "API\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:08:52.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:09:49.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Implementation\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "Implementation\\Services\\CarService.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Implementation\\Services\\CarService.cs",
+              "RelativeToolTip": "Implementation\\Services\\CarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:07:45.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Models\\Abstract\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Abstract\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Models\\Abstract\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Abstract\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:53:28.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarItem.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Data\\Entities\\CarItem.cs",
+              "RelativeDocumentMoniker": "Data\\Entities\\CarItem.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Data\\Entities\\CarItem.cs",
+              "RelativeToolTip": "Data\\Entities\\CarItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:58:39.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CustomAuthStateProvider.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Services\\CustomAuthStateProvider.cs",
+              "RelativeDocumentMoniker": "..\\CarWorld.Blazor\\Services\\CustomAuthStateProvider.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld.Blazor\\Services\\CustomAuthStateProvider.cs",
+              "RelativeToolTip": "..\\CarWorld.Blazor\\Services\\CustomAuthStateProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:06:32.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICarService.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Application\\Interfaces\\ICarService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\ICarService.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Application\\Interfaces\\ICarService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\ICarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T07:06:54.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sajin\\OneDrive\\Desktop\\CarWorld\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T06:50:40.627Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CarWorld.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\CarWorld.Blazor\\CarWorld.Blazor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

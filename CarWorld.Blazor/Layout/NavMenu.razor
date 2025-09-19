@@ -1,0 +1,65 @@
+﻿@using CarWorld.Blazor.Services
+@using Microsoft.AspNetCore.Components.Authorization
+
+<div class="top-row ps-3 navbar navbar-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="">CarWorld.Blazor</a>
+        <button title="Navigation menu" class="navbar-toggler" @onclick="ToggleNavMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+    </div>
+</div>
+
+<div class="@NavMenuCssClass nav-scrollable" @onclick="ToggleNavMenu">
+    <nav class="nav flex-column">
+        <div class="nav-item px-3">
+            <NavLink href="/dashboard" Match="NavLinkMatch.All">
+                <span class="oi oi-home" aria-hidden="true"></span> Dashboard
+            </NavLink>
+        </div>
+        <div class="nav-item px-3">
+            <NavLink href="/cars" Match="NavLinkMatch.All">
+                <span class="oi oi-list-rich" aria-hidden="true"></span> Cars
+            </NavLink>
+        </div>
+    </nav>
+
+    <AuthorizeView>
+        <Authorized>
+            <button class="btn btn-danger m-2" @onclick="Logout">Logout</button>
+        </Authorized>
+        <NotAuthorized>
+            <button class="btn btn-primary m-2" @onclick="Login">Login</button>
+        </NotAuthorized>
+    </AuthorizeView>
+</div>
+
+@code {
+    private bool collapseNavMenu = true;
+
+    private string? NavMenuCssClass => collapseNavMenu ? "collapse" : null;
+
+    private void ToggleNavMenu()
+    {
+        collapseNavMenu = !collapseNavMenu;
+    }
+
+    [Inject] Blazored.SessionStorage.ISessionStorageService SessionStorage { get; set; } = default!;
+    [Inject] NavigationManager Nav { get; set; } = default!;
+    [Inject] AuthenticationStateProvider AuthProvider { get; set; } = default!;
+
+    private async Task Logout()
+    {
+        if (AuthProvider is CustomAuthStateProvider customAuth)
+        {
+            await customAuth.NotifyUserLogout();
+        }
+
+        Nav.NavigateTo("/login", true);
+    }
+
+    private void Login()
+    {
+        Nav.NavigateTo("/login", true);
+    }
+}

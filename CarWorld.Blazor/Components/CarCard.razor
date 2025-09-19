@@ -1,0 +1,26 @@
+﻿@using CarWorld.Blazor.Models
+
+<div class="card" style="margin:10px; padding:15px; border:1px solid #ccc; border-radius:8px;">
+    <h4>@Car.Title (@Car.Status)</h4>
+    <p><b>Price:</b> $@Car.Price</p>
+    <p><b>Due Date:</b> @Car.DueDate.ToShortDateString()</p>
+    <p>@Car.Description</p>
+
+    @if (ShowActions)
+    {
+        <button class="btn btn-success me-2" @onclick="() => OnEdit.InvokeAsync(Car)">Edit</button>
+        <button class="btn btn-danger me-2" @onclick="() => OnDelete.InvokeAsync(Car.Id)">Delete</button>
+        @if (Car.Status != "Sold")
+        {
+            <button class="btn btn-warning" @onclick="() => OnMarkAsSold.InvokeAsync(Car)">Mark as Sold</button>
+        }
+    }
+</div>
+
+@code {
+    [Parameter] public CarDto Car { get; set; } = default!;
+    [Parameter] public EventCallback<CarDto> OnEdit { get; set; }
+    [Parameter] public EventCallback<int> OnDelete { get; set; }
+    [Parameter] public EventCallback<CarDto> OnMarkAsSold { get; set; }
+    [Parameter] public bool ShowActions { get; set; }
+}
